@@ -10,7 +10,7 @@ minimum standard.
 
 ## Installation
 
-Requires Python 3.9 or newer. No third-party packages.
+Requires Python 3.10 or newer. No third-party packages.
 
 ```bash
 pip install .
